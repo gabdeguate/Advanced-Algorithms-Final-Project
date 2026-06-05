@@ -1,0 +1,49 @@
+# Agent and local assistant files
+.agents/
+.claude/
+.codex/
+AGENTS.md
+CLAUDE.md
+
+# Python caches and build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Python virtual environments and dependency state
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+Pipfile.lock
+poetry.lock
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# JavaScript dependencies and build outputs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and local config
+.env
+.env.*
+*.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
